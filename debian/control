@@ -1,15 +1,45 @@
-Source: template-repository
-Section: unknown
+Source: ttkthemes
+Maintainer: Tcl/Tk Debian Packagers <pkg-tcltk-devel@lists.alioth.debian.org>
+Uploaders: Ole Streicher <olebole@debian.org>
+Section: interpreters
 Priority: optional
-Maintainer: Tsic404 <liuheng@deepin.org>
-Build-Depends: debhelper (>= 11)
-Standards-Version: 4.1.3
-Homepage: https://github.com/deepin-community/template-repository
-#Vcs-Browser: https://salsa.debian.org/debian/deepin-community-template-repository
-#Vcs-Git: https://salsa.debian.org/debian/deepin-community-template-repository.git
+Build-Depends: debhelper-compat (= 13),
+               dh-python,
+               python3-all,
+               python3-pil,
+               python3-pytest,
+               python3-setuptools,
+               python3-tk,
+               xauth,
+               xvfb
+Standards-Version: 4.5.1
+Vcs-Browser: https://salsa.debian.org/tcltk-team/ttkthemes
+Vcs-Git: https://salsa.debian.org/tcltk-team/ttkthemes.git
+Homepage: https://github.com/TkinterEP/ttkthemes
+Rules-Requires-Root: no
 
-Package: template-repository
-Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
-Description: <insert up to 60 chars description>
- <insert long description, indented with spaces>
+Package: tcl-ttkthemes
+Architecture: all
+Depends: tcl,
+         tk,
+         ${misc:Depends}
+Description: Themes for the ttk extensions for Tkinter
+ This package contains a number of themes for the ttk extension for Tkinter
+ by various authors. ttkthemes supports the creation of custom themes based
+ upon static themes during runtime.
+
+Package: python3-ttkthemes
+Architecture: all
+Depends: ${misc:Depends},
+         ${python3:Depends},
+         python3-tk,
+         tcl-ttkthemes
+Recommends: ${python3:Recommends}
+Suggests: ${python3:Suggests}
+Section: python
+Description: Themes for the ttk extensions for python3-tk
+ This package contains a number of themes for the ttk extension for Tkinter
+ by various authors. ttkthemes supports the creation of custom themes based
+ upon static themes during runtime.
+ .
+ This package provides the Python 3 version.

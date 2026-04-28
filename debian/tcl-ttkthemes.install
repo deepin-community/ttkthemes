@@ -1,0 +1,5 @@
+ttkthemes/themes/ usr/share/tcltk/ttkthemes
+ttkthemes/png/ usr/share/tcltk/ttkthemes
+ttkthemes/gif/ usr/share/tcltk/ttkthemes
+ttkthemes/advanced/ usr/share/tcltk/ttkthemes
+debian/pkgIndex.tcl usr/share/tcltk/ttkthemes
